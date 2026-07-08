@@ -1,0 +1,18 @@
+{
+  "buildCommand": "cd src/FE_THLTW && npm install && npm run build",
+  "outputDirectory": "src/FE_THLTW/dist",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://ript1307-02-2026-nhom-12-kthp.onrender.com/api/:path*"
+    },
+    {
+      "source": "/socket.io/:path*",
+      "destination": "https://ript1307-02-2026-nhom-12-kthp.onrender.com/socket.io/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
